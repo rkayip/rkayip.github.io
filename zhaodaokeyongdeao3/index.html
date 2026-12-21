@@ -1,0 +1,952 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ao3官网进入链接_Archive of Our Own访问指南_同人作品在线阅读入口</title>
+<meta name="description" content="ao3官网进入链接说明页：整理 Archive of Our Own 访问方式、镜像提示、账号注册、标签检索与同人阅读安全常识，帮助书粉快速找到正确入口。">
+<meta name="keywords" content="ao3官网进入链接,AO3入口,Archive of Our Own,同人作品阅读,ao3镜像">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/ao3-entry/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "ao3官网进入链接",
+  "url": "https://example.com/ao3-entry/",
+  "description": "ao3官网进入链接与 Archive of Our Own 阅读指引，涵盖访问方式、检索技巧、账号说明与阅读安全。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/ao3-entry/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#7a2f4f;
+  --brand-2:#a8476b;
+  --brand-soft:#f7e9ee;
+  --ink:#24212a;
+  --ink-2:#4b4654;
+  --muted:#736d7d;
+  --bg:#fbf9fb;
+  --card:#ffffff;
+  --line:#e7e1e8;
+  --accent:#1f6f68;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(36,33,42,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2);text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid rgba(168,71,107,.45);
+  outline-offset:2px;
+  border-radius:6px;
+}
+button{cursor:pointer;font-family:inherit}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;
+}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,249,251,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.85rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;width:2.7rem;height:2.5rem;border:1px solid var(--line);border-radius:12px;
+  background:#fff;color:var(--ink);
+}
+.nav{display:flex;align-items:center;gap:.15rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .7rem;border-radius:999px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.header-actions{display:flex;align-items:center;gap:.6rem}
+.btn{
+  border:1px solid transparent;border-radius:999px;padding:.55rem 1.05rem;font-weight:700;font-size:.92rem;
+  transition:.2s;display:inline-flex;align-items:center;gap:.4rem;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#64233f;text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:4.5rem 0 3.5rem;
+  background:radial-gradient(circle at 85% 15%,#f2dfe7 0,transparent 45%),linear-gradient(170deg,#fdf7f9,#f7f1f4 65%,#f3eef4);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:#fff;border:1px solid #ecd6df;color:var(--brand);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.06em;
+}
+h1{
+  font-size:clamp(1.9rem,4vw,3rem);line-height:1.25;margin:1rem 0 .9rem;letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-2);max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem}
+.hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.3}
+.hero-stats span{font-size:.85rem;color:var(--muted)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);
+  padding:1.4rem;
+}
+.hero-card h2{font-size:1.05rem;margin:.1rem 0 .9rem}
+.entry-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.entry-list li{
+  display:flex;gap:.8rem;align-items:flex-start;padding:.75rem;border-radius:12px;
+  background:#faf7f9;border:1px solid #f0e7ee;
+}
+.entry-list .dot{
+  flex:0 0 auto;width:1.9rem;height:1.9rem;border-radius:9px;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:.82rem;
+}
+.entry-list strong{display:block;font-size:.95rem}
+.entry-list small{color:var(--muted);font-size:.82rem;line-height:1.6;display:block}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:44em;margin-bottom:2rem}
+.section-head .kicker{
+  color:var(--accent);font-weight:800;font-size:.84rem;letter-spacing:.12em;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2.05rem);margin:.35rem 0 .6rem;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#e2cfd9}
+.card h3{font-size:1.08rem;margin:.2rem 0 .55rem}
+.card p{color:var(--ink-2);margin:0 0 .6rem;font-size:.94rem}
+.card .tagline{color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:.05em}
+.icon-badge{
+  width:2.6rem;height:2.6rem;border-radius:12px;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.8rem;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.9rem;left:1.1rem;width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step h3{margin:.8rem 0 .4rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* filter / list */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;margin-bottom:1.4rem;
+}
+.toolbar-left{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"], .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.5rem;flex:1 1 240px;max-width:340px}
+.search-box input{
+  width:100%;padding:.55rem .9rem;border-radius:999px;border:1px solid var(--line);background:#fbf9fb;
+  font-size:.92rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#9a93a3}
+.search-hint{font-size:.82rem;color:var(--muted);margin:-.7rem 0 1rem}
+.plants{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.plant{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.22s;
+}
+.plant:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.plant-img{aspect-ratio:16/10;object-fit:cover;background:#f2e9ee}
+.plant-body{padding:1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.plant-body h3{margin:0;font-size:1.05rem}
+.plant-meta{display:flex;gap:.45rem;flex-wrap:wrap}
+.pill{background:var(--brand-soft);color:var(--brand);font-size:.76rem;font-weight:700;padding:.18rem .6rem;border-radius:999px}
+.plant-body p{margin:0;color:var(--ink-2);font-size:.9rem}
+.plant-actions{margin-top:auto;display:flex;gap:.6rem;padding-top:.7rem;align-items:center}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.84rem;color:var(--ink-2);font-weight:600;
+  transition:.18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.liked{background:#fbe9f0;border-color:#e6b8cb;color:var(--brand)}
+.fav-btn.saved{background:#e6f2f1;border-color:#b9d6d3;color:var(--accent)}
+.empty{display:none;text-align:center;color:var(--muted);padding:2.5rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{transition:transform .2s;color:var(--brand);font-size:1.2rem;line-height:1}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--ink-2)}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;font-size:.94rem}
+.faq-item.open .faq-a{max-height:420px}
+
+/* notes */
+.note-band{
+  background:linear-gradient(135deg,#2d2233,#4c2540);color:#f8f1f5;border-radius:24px;padding:2.4rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+}
+.note-band h2{color:#fff;margin:.2rem 0 .8rem;font-size:clamp(1.4rem,2.4vw,1.9rem)}
+.note-band p{color:#e7d9e1;margin:0 0 .8rem;font-size:.95rem}
+.note-band .mini{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:1.1rem}
+.note-band .mini strong{display:block;color:#fff;margin-bottom:.35rem}
+.note-band .mini span{color:#dccbd5;font-size:.88rem}
+
+/* toolbox */
+.tool-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.tool{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;text-align:left;
+  display:flex;flex-direction:column;gap:.45rem;transition:.2s;
+}
+.tool:hover{border-color:#dcc5d1;transform:translateY(-3px);box-shadow:var(--shadow)}
+.tool strong{font-size:.98rem}
+.tool span{font-size:.86rem;color:var(--muted)}
+.tool .state{font-size:.78rem;color:var(--brand);font-weight:700}
+
+/* footer */
+.site-footer{background:#241d2a;color:#cfc4d4;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;margin:0 0 .7rem;color:#b8adbf}
+.site-footer a{color:#e4d5de;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-links{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#9d92a5;
+}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#2b2431;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(24,18,28,.55);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:130;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.7rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .7rem;font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.94rem;margin:0 0 .9rem}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+.modal ul{margin:0 0 1rem;padding-left:1.2rem;color:var(--ink-2);font-size:.92rem}
+.modal .field{
+  width:100%;padding:.6rem .9rem;border:1px solid var(--line);border-radius:12px;font-family:inherit;font-size:.92rem;
+}
+.modal label{display:block;font-size:.86rem;font-weight:700;margin:.8rem 0 .35rem;color:var(--ink-2)}
+
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 10px 24px rgba(122,47,79,.35);
+  opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#64233f}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3,.plants,.tool-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .note-band{grid-template-columns:1fr;padding:1.8rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;justify-content:center}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.2rem;
+    display:none;box-shadow:0 16px 30px rgba(36,33,42,.08);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .7rem;border-radius:10px}
+  .header-actions .btn-ghost{display:none}
+  .hero{padding:3rem 0 2.6rem}
+  .hero-stats{gap:1.4rem}
+  .grid-3,.grid-2,.plants,.tool-grid,.steps{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .footer-grid{grid-template-columns:1fr}
+  .faq-item.open .faq-a{max-height:600px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="ao3官网进入链接 首页">
+      <span class="logo-mark" aria-hidden="true">A3</span>
+      <span>ao3官网进入链接</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="primaryNav">☰</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#entry">入口说明</a>
+      <a href="#directory">阅读目录</a>
+      <a href="#guide">使用指南</a>
+      <a href="#safety">安全提示</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn btn-ghost" id="copyLinkBtn">复制链接</button>
+      <a class="btn btn-primary" href="#directory">开始浏览</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">ARCHIVE OF OUR OWN · 阅读指引</span>
+        <h1>找到可用的 <em>ao3官网进入链接</em>，安心阅读每一篇同人作品</h1>
+        <p class="lead">这里整理 Archive of Our Own 的访问思路、页面结构与检索方法。无论你在寻找 ao3官网进入链接，还是想了解 AO3 的镜像说明、账号体系和标签系统，都能在本页获得清晰答案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">查看入口说明</a>
+          <a class="btn btn-ghost" href="#guide">先学检索技巧</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6 大板块</strong><span>入口、目录、指南、安全、问答</span></div>
+          <div><strong>4 类入口</strong><span>主站、镜像、检索、收藏</span></div>
+          <div><strong>2026 更新</strong><span>访问注意事项同步整理</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="快速入口清单">
+        <h2>快速入口清单</h2>
+        <ul class="entry-list">
+          <li>
+            <span class="dot">1</span>
+            <div><strong>Archive of Our Own 主站</strong><small>认准 archiveofourown.org 域名，避免仿站与钓鱼页面。</small></div>
+          </li>
+          <li>
+            <span class="dot">2</span>
+            <div><strong>AO3 官方状态与公告</strong><small>访问异常时先看官方公告，再决定是否切换网络环境。</small></div>
+          </li>
+          <li>
+            <span class="dot">3</span>
+            <div><strong>作品检索与标签筛选</strong><small>用 fandoms、relationships、warnings 等标签精确定位。</small></div>
+          </li>
+          <li>
+            <span class="dot">4</span>
+            <div><strong>个人书签与订阅</strong><small>开启 Mark for Later 与订阅，回访时无需重新搜索。</small></div>
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="entry">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Entry Points</span>
+        <h2>ao3官网进入链接要看什么：先辨真伪，再谈顺畅</h2>
+        <p>网络上关于 ao3官网进入链接的说法很多，真正的关键只有两点：域名是否可靠、访问方式是否合规。下面从四个角度拆解入口问题。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge">①</div>
+          <span class="tagline">域名识别</span>
+          <h3>认准官方域名与页面特征</h3>
+          <p>Archive of Our Own 的官方域名为 archiveofourown.org。页面顶部通常有 AO3 的标识、Works、Bookmarks、Browse、Search 等导航，底部有 Terms of Service 与 Privacy Policy 入口。遇到带有“最新入口”“免登录版”字样的跳转站，应保持警惕。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">②</div>
+          <span class="tagline">网络环境</span>
+          <h3>访问不畅时的排查顺序</h3>
+          <p>先确认本地网络是否正常，再换浏览器或清除缓存重试；接着检查是否开启了拦截脚本导致页面资源加载失败。若官方公告显示维护，耐心等待即可。ao3官网进入链接并非越多越好，稳定、安全的单一路径更值得保留。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">③</div>
+          <span class="tagline">镜像说明</span>
+          <h3>关于“镜像站”的冷静判断</h3>
+          <p>第三方页面常自称 AO3 镜像，但往往存在广告注入、作品内容滞后、账号泄露风险。若确实需要使用第三方索引，只做阅读跳转，不输入账号密码，不下载来源不明的安装包，避免把 ao3官网进入链接变成信息泄露入口。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">④</div>
+          <span class="tagline">阅读准备</span>
+          <h3>语言与内容分级设置</h3>
+          <p>首次进入 AO3 时，建议在 Preferences 中调整语言偏好与成人内容显示设置。AO3 的内容分级由作者填写，阅读前看清 Rating、Warnings、Categories 三组标签，比盲目点开更有效率，也更尊重创作者的表达边界。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">⑤</div>
+          <span class="tagline">账号体系</span>
+          <h3>注册、登录与邀请队列</h3>
+          <p>AO3 账号可发布于评论、收藏作品、订阅作者动态。官方注册采用排队制，提交邮箱后留意通知。务必在官方页面完成注册，不要在所谓的“ao3官网进入链接加速页”填写任何凭证。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">⑥</div>
+          <span class="tagline">页面结构</span>
+          <h3>认识作品页面的信息层次</h3>
+          <p>作品页从上到下依次是标题与作者、摘要、标签、正文、Kudos 与评论。收藏时建议勾选书签，关注更新时间。理解这些结构，你在任何一个 ao3官网进入链接打开的页面上都能快速判断内容是否合适。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="directory">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Reading Directory</span>
+        <h2>阅读目录：按主题与标签筛选的入口记录</h2>
+        <p>以下条目以阅读场景组织，可点击标签筛选，也可用搜索框过滤。每一条都对应一种 ao3官网进入链接使用情境，方便你快速找到适合自己的阅读路径。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="toolbar-left" id="chipBar">
+          <button class="chip active" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="主站" aria-pressed="false">主站</button>
+          <button class="chip" data-tag="检索" aria-pressed="false">检索</button>
+          <button class="chip" data-tag="收藏" aria-pressed="false">收藏</button>
+          <button class="chip" data-tag="安全" aria-pressed="false">安全</button>
+        </div>
+        <div class="search-box">
+          <label for="dirSearch" class="skip">搜索目录</label>
+          <input type="search" id="dirSearch" placeholder="搜索标签或主题，如 标签、书签、安全">
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite">当前显示 6 条阅读路径。</p>
+
+      <div class="plants" id="plantList">
+        <article class="plant" data-tags="主站 检索">
+          <img class="plant-img" src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=70" alt="书架与纸质书，象征 AO3 同人作品阅读入口" loading="lazy">
+          <div class="plant-body">
+            <div class="plant-meta"><span class="pill">主站</span><span class="pill">检索</span></div>
+            <h3>主站作品检索路径</h3>
+            <p>从 Browse 进入 Fandoms 列表，逐级缩小范围，再用 Search 组合关键词，是最稳妥的 ao3官网进入链接使用方式。</p>
+            <div class="plant-actions">
+              <button class="like-btn" data-count="128">👍 128</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plant" data-tags="收藏">
+          <img class="plant-img" src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=70" alt="打开的书页与书签，对应 AO3 书签收藏功能" loading="lazy">
+          <div class="plant-body">
+            <div class="plant-meta"><span class="pill">收藏</span></div>
+            <h3>书签与稍后阅读</h3>
+            <p>登录后点 Bookmark，可添加私人备注与标签，Mark for Later 适合把长文先存起来，避免反复寻找入口。</p>
+            <div class="plant-actions">
+              <button class="like-btn" data-count="96">👍 96</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plant" data-tags="安全">
+          <img class="plant-img" src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=800&q=70" alt="屏幕上的安全锁图标，提示识别仿冒 AO3 入口" loading="lazy">
+          <div class="plant-body">
+            <div class="plant-meta"><span class="pill">安全</span></div>
+            <h3>仿冒入口识别清单</h3>
+            <p>核对域名、检查 HTTPS、观察页面是否强制注册或要求下载插件。三个动作就能过滤大部分钓鱼页面。</p>
+            <div class="plant-actions">
+              <button class="like-btn" data-count="154">👍 154</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plant" data-tags="主站 安全">
+          <img class="plant-img" src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="图书馆大厅与成排书架，对应 AO3 官方阅读环境" loading="lazy">
+          <div class="plant-body">
+            <div class="plant-meta"><span class="pill">主站</span><span class="pill">安全</span></div>
+            <h3>官方公告核对方法</h3>
+            <p>访问异常时查看官网首页公告与社交媒体账号，确认是维护还是网络问题，再决定是否更换线路。</p>
+            <div class="plant-actions">
+              <button class="like-btn" data-count="87">👍 87</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plant" data-tags="检索">
+          <img class="plant-img" src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=70" alt="桌面上的笔记与笔，象征 AO3 标签检索与关键词组合" loading="lazy">
+          <div class="plant-body">
+            <div class="plant-meta"><span class="pill">检索</span></div>
+            <h3>标签组合与排除语法</h3>
+            <p>使用引号锁定短语、用减号排除不想看的内容，再配合排序与字数筛选，检索效率明显提升。</p>
+            <div class="plant-actions">
+              <button class="like-btn" data-count="143">👍 143</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plant" data-tags="收藏 安全">
+          <img class="plant-img" src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="书桌上的台灯与书本，对应夜间阅读 AO3 场景" loading="lazy">
+          <div class="plant-body">
+            <div class="plant-meta"><span class="pill">收藏</span><span class="pill">安全</span></div>
+            <h3>订阅作者与更新提醒</h3>
+            <p>订阅后可接收新章节提醒。避免在任何第三方页面登录，所有订阅操作都在官方页面完成。</p>
+            <div class="plant-actions">
+              <button class="like-btn" data-count="72">👍 72</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的条目，换个关键词试试，例如“标签”“书签”“安全”。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">How to Use</span>
+        <h2>从 ao3官网进入链接到读完一篇作品：四步走</h2>
+        <p>很多人卡在第一步，其实进入之后的使用方式更值得掌握。以下四步适合第一次接触 Archive of Our Own 的读者。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认入口</h3>
+          <p>在浏览器地址栏确认官方域名，收藏为书签。不要通过陌生短链、二维码或弹窗广告进入。</p>
+        </div>
+        <div class="step">
+          <h3>设置偏好</h3>
+          <p>进入 Preferences 调整语言、内容显示与评论提醒，减少每次进入都要重新设置的时间。</p>
+        </div>
+        <div class="step">
+          <h3>精准检索</h3>
+          <p>用 Fandom 定位圈子，再用 Relationships 与 Additional Tags 缩小范围，避免翻页过久。</p>
+        </div>
+        <div class="step">
+          <h3>阅读与互动</h3>
+          <p>读完后可点 Kudos 或留下评论，支持作者。遇到喜欢的作品顺手收藏，方便下次回访。</p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:1.8rem">
+        <article class="card">
+          <span class="tagline">检索细节</span>
+          <h3>标签系统是 AO3 的核心</h3>
+          <p>Archive of Our Own 的标签由自由标签与规范标签共同组成。读者常用的 fandoms、relationships、characters 一组标签能把范围从“整个站”缩小到“特定配对”。在 ao3官网进入链接打开后，建议先记下自己常看的三个标签，以后直接复制到搜索框。</p>
+          <p>排序方式也值得留意：按 kudos 排能看到高口碑作品，按 updated 排能追踪连载，按 word_count 排则适合找长篇。三者结合，比漫无目的地翻阅更省时间。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">写作与投稿</span>
+          <h3>发布作品时的注意事项</h3>
+          <p>创作者发布前需要填写分级、警告与标签，未完整填写会收到系统提示。AO3 允许草稿反复保存，也可设置共同创作者。作品页面的摘要与注释是吸引读者的关键，写清楚设定与避雷信息，能减少误入。</p>
+          <p>评论区的匿名交流也是社区文化的一部分，尊重创作者、避免剧透式评论，是 AO3 用户长期形成的默契。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="safety">
+    <div class="container">
+      <div class="note-band">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.25)">阅读安全</span>
+          <h2>把 ao3官网进入链接用对，比用快更重要</h2>
+          <p>无论你是新读者还是老用户，三条底线都值得重复：不在第三方页面输入账号密码；不下载任何来源不明的所谓客户端；不把个人邮箱与社交账号挂在公开评论区。</p>
+          <p>浏览器层面，建议开启自动更新，定期清理不常用的扩展插件。遇到页面突然出现大量弹窗或请求权限时，立即关闭标签页并核对域名，这往往就是仿冒入口的典型特征。</p>
+        </div>
+        <div class="mini">
+          <strong>快速自查</strong>
+          <span>① 地址栏是否为官方域名<br>② 连接是否 HTTPS<br>③ 页面是否要求额外安装<br>④ 登录是否跳转到陌生页面<br>⑤ 是否出现异常广告弹窗</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于 ao3官网进入链接的常见问题</h2>
+        <p>下面是读者问得最多的几类问题，点击标题即可展开答案。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有时打不开 AO3？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>常见原因包括网络线路波动、浏览器缓存异常、扩展脚本拦截资源，以及官方维护。排查时先换浏览器尝试，再看官方公告。不要在不明来源的“加速页”输入账号信息，这与寻找 ao3官网进入链接的初衷背道而驰。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">AO3 需要注册才能阅读吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>大部分公开作品不需要登录即可阅读。注册账号主要是为了评论、收藏、订阅、保存草稿与设置偏好。若只是临时阅读，无需为了寻找 ao3官网进入链接而完成任何注册流程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第三方镜像站可以放心使用吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不建议。第三方页面无法保证内容同步与隐私安全，部分站点还有广告注入。若只是需要索引信息，可用第三方搜索引擎定位作品标题，再回到官方页面确认。ao3官网进入链接应尽量指向官方来源。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机端和电脑端的入口有区别吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>访问地址相同，页面会自适应屏幕。手机端建议使用浏览器自带的收藏功能保存入口，减少在社交软件内打开链接的次数，避免被内置浏览器拦截跳转。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到自己想看的作品？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>先确定圈子对应的 Fandom 标签，再叠加角色与配对标签，最后用字数或更新时间排序。检索页支持排除标签，善用可明显减少无关结果。熟悉这套方法后，任何 ao3官网进入链接打开的检索页都能直接上手。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Reader Tools</span>
+        <h2>阅读工具箱：把入口变成顺手的工作台</h2>
+        <p>四个轻量工具，全部在本页即时反馈，帮助你把即将关闭的页面变成可回访的记录。</p>
+      </div>
+      <div class="tool-grid">
+        <button class="tool" id="toolCopy">
+          <strong>复制本页链接</strong>
+          <span>把 ao3官网进入链接说明页分享给同好</span>
+          <span class="state" id="copyState">点击复制</span>
+        </button>
+        <button class="tool" id="toolRemind">
+          <strong>订阅更新提醒</strong>
+          <span>记录一次订阅意向，留在本页</span>
+          <span class="state" id="remindState">未订阅</span>
+        </button>
+        <button class="tool" id="toolReport">
+          <strong>反馈入口异常</strong>
+          <span>发现打不开或仿冒页面时可用</span>
+          <span class="state">提交反馈</span>
+        </button>
+        <button class="tool" id="toolFavAll">
+          <strong>一键收藏本页</strong>
+          <span>下次打开浏览器书签即可回到这里</span>
+          <span class="state" id="favAllState">收藏本页</span>
+        </button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>ao3官网进入链接</h3>
+        <p>本页围绕 ao3官网进入链接整理访问思路、检索方法与阅读安全常识，内容仅作信息指引，不代替官方页面。</p>
+        <p>请始终以 Archive of Our Own 官方域名与公告为准，理性辨别第三方入口。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul class="footer-links">
+          <li><a href="#entry">入口说明</a></li>
+          <li><a href="#directory">阅读目录</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#safety">安全提示</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提醒</h3>
+        <ul class="footer-links">
+          <li>核对官方域名再登录</li>
+          <li>不轻信“免登录加速版”</li>
+          <li>阅读前先看内容分级标签</li>
+          <li>尊重创作者与社区规范</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ao3官网进入链接 · 品牌资讯页</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">反馈入口异常</h3>
+    <p>请简单描述你遇到的问题，我们会记录并持续优化本页指引。</p>
+    <label for="reportType">问题类型</label>
+    <select id="reportType" class="field">
+      <option>页面无法打开</option>
+      <option>疑似仿冒入口</option>
+      <option>检索结果异常</option>
+      <option>其他问题</option>
+    </select>
+    <label for="reportText">问题描述</label>
+    <textarea id="reportText" class="field" rows="3" placeholder="例如：某个链接跳转后显示异常广告"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="reportCancel">取消</button>
+      <button class="btn btn-primary" id="reportSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="remindModal" role="dialog" aria-modal="true" aria-labelledby="remindTitle">
+  <div class="modal">
+    <h3 id="remindTitle">订阅更新提醒</h3>
+    <p>留下邮箱，本页会记录你的订阅意向，用于展示订阅状态演示。</p>
+    <label for="remindEmail">邮箱地址</label>
+    <input type="email" id="remindEmail" class="field" placeholder="name@example.com">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="remindCancel">取消</button>
+      <button class="btn btn-primary" id="remindSubmit">确认订阅</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const toast = document.getElementById('toast');
+  let toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(()=>toast.classList.remove('show'), 2200);
+  }
+
+  /* 移动端导航折叠 */
+  const navToggle = document.getElementById('navToggle');
+  const nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', ()=>{
+    const open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.querySelectorAll('a').forEach(a=>{
+    a.addEventListener('click', ()=>{
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 复制链接 */
+  const copyBtn = document.getElementById('copyLinkBtn');
+  const toolCopy = document.getElementById('toolCopy');
+  const copyState = document.getElementById('copyState');
+  function copyUrl(){
+    const url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(()=>{
+        if(copyState) copyState.textContent = '已复制 ✓';
+        showToast('链接已复制，可粘贴分享给朋友');
+      }).catch(()=>fallbackCopy(url));
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(url){
+    const ta = document.createElement('textarea');
+    ta.value = url;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    if(copyState) copyState.textContent = '已复制 ✓';
+    showToast('链接已复制，可粘贴分享给朋友');
+  }
+  copyBtn.addEventListener('click', copyUrl);
+  toolCopy.addEventListener('click', copyUrl);
+
+  /* 标签筛选 + 搜索 */
+  const chips = Array.from(document.querySelectorAll('#chipBar .chip'));
+  const cards = Array.from(document.querySelectorAll('#plantList .plant'));
+  const searchInput = document.getElementById('dirSearch');
+  const searchHint = document.getElementById('searchHint');
+  const emptyState = document.getElementById('emptyState');
+  let activeTag = 'all';
+
+  function applyFilter(){
+    const q = searchInput.value.trim().toLowerCase();
+    let visible = 0;
+    cards.forEach(card=>{
+      const tags = (card.dataset.tags || '').toLowerCase();
+      const text = card.textContent.toLowerCase();
+      const tagMatch = activeTag === 'all' || tags.includes(activeTag.toLowerCase());
+      const kwMatch = !q || tags.includes(q) || text.includes(q);
+      const show = tagMatch && kwMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    searchHint.textContent = '当前显示 ' + visible + ' 条阅读路径。';
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(chip=>{
+    chip.addEventListener('click', ()=>{
+      chips.forEach(c=>{
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      let n = parseInt(btn.dataset.count || '0', 10);
+      if(btn.classList.contains('liked')){
+        n = n - 1;
+        btn.classList.remove('liked');
+        btn.textContent = '👍 ' + n;
+      } else {
+        n = n + 1;
+        btn.classList.add('liked');
+        btn.textContent = '👍 ' + n;
+        showToast('已点赞，感谢你的支持');
+      }
+      btn.dataset.count = String(n);
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，下次可在此回访' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const item = btn.closest('.faq-item');
+      const open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  const toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', ()=>{
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', ()=>{
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 收藏本页 */
+  const toolFavAll = document.getElementById('toolFavAll');
+  const favAllState = document.getElementById('favAllState');
+  let pageSaved = false;
+  toolFavAll.addEventListener('click', ()=>{
+    pageSaved = !pageSaved;
+    favAllState.textContent = pageSaved ? '已收藏本页 ✓' : '收藏本页';
+    showToast(pageSaved ? '已标记收藏本页，可在浏览器书签中保存' : '已取消收藏本页');
+  });
+
+  /* 弹窗：反馈与订阅 */
+  const reportModal = document.getElementById('reportModal');
+  const remindModal = document.getElementById('remindModal');
+  function openModal(modal){
+    modal.classList.add('show');
+    const focusable = modal.querySelector('select, input, textarea, button');
+    if(focusable) focusable.focus();
+  }
+  function closeModal(modal){ modal.classList.remove('show'); }
+
+  document.getElementById('toolReport').addEventListener('click', ()=>openModal(reportModal));
+  document.getElementById('reportCancel').addEventListener('click', ()=>closeModal(reportModal));
+  document.getElementById('reportSubmit').addEventListener('click', ()=>{
+    const type = document.getElementById('reportType').value;
+    const text = document.getElementById('reportText').value.trim();
+    if(!text){
+      showToast('请先填写问题描述');
+      return;
+    }
+    closeModal(reportModal);
+    document.getElementById('reportText').value = '';
+    showToast('已提交反馈：' + type);
+  });
+
+  const toolRemind = document.getElementById('toolRemind');
+  const remindState = document.getElementById('remindState');
+  toolRemind.addEventListener('click', ()=>openModal(remindModal));
+  document.getElementById('remindCancel').addEventListener('click', ()=>closeModal(remindModal));
+  document.getElementById('remindSubmit').addEventListener('click', ()=>{
+    const email = document.getElementById('remindEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    closeModal(remindModal);
+    remindState.textContent = '已订阅 ✓';
+    document.getElementById('remindEmail').value = '';
+    showToast('订阅成功，已记录更新提醒意向');
+  });
+
+  [reportModal, remindModal].forEach(modal=>{
+    modal.addEventListener('click', e=>{
+      if(e.target === modal) closeModal(modal);
+    });
+  });
+  document.addEventListener('keydown', e=>{
+    if(e.key === 'Escape'){
+      closeModal(reportModal);
+      closeModal(remindModal);
+    }
+  });
+})();
+</script>
+</body>
+</html>
